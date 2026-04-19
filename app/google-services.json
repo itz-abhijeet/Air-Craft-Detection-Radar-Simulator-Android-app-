@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "528187697558",
+    "project_id": "plane-tracker-d8524",
+    "storage_bucket": "plane-tracker-d8524.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:528187697558:android:fa42a37e71ffe0690e15b7",
+        "android_client_info": {
+          "package_name": "com.example.aircraftdetectionjava"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtw8V5pqwd-HnrrsI9CsxmqzA05ewudTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
